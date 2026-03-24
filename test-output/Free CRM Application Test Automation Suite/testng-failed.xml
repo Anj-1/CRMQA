@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Free CRM Application Test Automation Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="org.testng.reporters.XMLReporter"/>
+  </listeners>
+  <test thread-count="5" name="Free CRM Application Testcases(failed)">
+    <classes>
+      <class name="com.crm.qa.Testcases.ContactspageTestCase">
+        <methods>
+          <include name="clickCreateNewContactsbtn"/>
+          <include name="teardown"/>
+          <include name="validateContactsPageLabel"/>
+          <include name="setup"/>
+          <include name="selectContactsText"/>
+        </methods>
+      </class> <!-- com.crm.qa.Testcases.ContactspageTestCase -->
+      <class name="com.crm.qa.Testcases.SignUpPageTestCase">
+        <methods>
+          <include name="registerPageTitleTest"/>
+          <include name="signUptest"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.crm.qa.Testcases.SignUpPageTestCase -->
+      <class name="com.crm.qa.Testcases.HomePageTestCase">
+        <methods>
+          <include name="teardown"/>
+          <include name="homePageTitleTest"/>
+          <include name="verifycontactLinkTest"/>
+          <include name="verifycalendarLinkTest"/>
+          <include name="setup"/>
+          <include name="verifytaskLinkTest"/>
+          <include name="validateUsrName"/>
+        </methods>
+      </class> <!-- com.crm.qa.Testcases.HomePageTestCase -->
+    </classes>
+  </test> <!-- Free CRM Application Testcases(failed) -->
+</suite> <!-- Failed suite [Free CRM Application Test Automation Suite] -->
